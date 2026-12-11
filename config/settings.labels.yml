@@ -11,3 +11,7 @@ client_id:
 client_secret:
   label: Service principal secret
   info: 'Its secret. Read as AZURE_CLIENT_SECRET.'
+label:
+  label: Menu button name
+  info: The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.
+  languages: true

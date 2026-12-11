@@ -1,0 +1,19 @@
+{
+  "Azure": "Azure",
+  "AZURE": "AZURE",
+  "Deploy (zip deploy to the slot)…": "نشر (نشر zip إلى الفتحة)…",
+  "Last 10 deployments": "آخر 10 عمليات نشر",
+  "Link and slots": "الربط والفتحات",
+  "list failed": "فشل عرض القائمة",
+  "Tail the slot logs": "متابعة سجلات الفتحة",
+  "Subscription": "الاشتراك",
+  "The subscription id or name the web apps live in (az account list).": "معرّف الاشتراك أو اسمه الذي توجد فيه تطبيقات الويب (az account list).",
+  "Tenant id": "معرّف المستأجر",
+  "The Entra tenant of the service principal (optional when the host login is mounted).": "مستأجر Entra لكيان الخدمة (اختياري عند ربط تسجيل دخول المضيف).",
+  "Service principal client id": "معرّف عميل كيان الخدمة",
+  "An app registration with Contributor on the resource groups (optional when the host login is mounted). Read as AZURE_CLIENT_ID.": "تسجيل تطبيق بدور Contributor على مجموعات الموارد (اختياري عند ربط تسجيل دخول المضيف). يُقرأ باسم AZURE_CLIENT_ID.",
+  "Service principal secret": "سر كيان الخدمة",
+  "Its secret. Read as AZURE_CLIENT_SECRET.": "سرّه. يُقرأ باسم AZURE_CLIENT_SECRET.",
+  "Menu button name": "اسم زر القائمة",
+  "The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.": "اسم زر هذه الإضافة في كل صف موقع بدلًا من اسم المزوّد، بكل لغة إن شئت. يُبقي الحقل الفارغ اسم المزوّد."
+}
