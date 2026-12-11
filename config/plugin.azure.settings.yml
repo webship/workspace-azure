@@ -9,3 +9,6 @@ tenant_id: CHANGE_ME
 client_id: CHANGE_ME
 # Its secret. Read as AZURE_CLIENT_SECRET.
 client_secret: CHANGE_ME
+# The name of this plugin's menu button on a site row, instead of the provider's: one string, or one
+# per language, label: { en: Acme Cloud, ar: "سحابة أكمي" }. Empty keeps the provider's name.
+label: ""
