@@ -1,5 +1,9 @@
 # @webship.co/workspace-azure
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-azure) · [GitHub](https://github.com/webship/workspace-azure) · [Issues](https://github.com/webship/workspace-azure/issues) · [Releases](https://github.com/webship/workspace-azure/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/azure) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Azure for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **AZURE**
 menu on every site row, a live-site chip on the project card, "Link to Azure" when a new folder is
 made, and the `cmd-tools-azure.sh` command in every site workspace. A provider of
@@ -8,15 +12,17 @@ the environments modal, the get-database-and-files flow and the New-folder secti
 
 App Service is the Azure product with environments the way the family understands them: a web app (production) and its deployment slots, each with a host name and a state. A deploy is a zip deploy of the current code to the chosen slot; the logs are `az webapp log tail`; the history is the deployment list. Azure Database for MySQL is not reachable generically from a laptop and App Service has no files mount of its own, so there is no `--pull-db` or `--pull-files`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-azure
+bash core/scripts/plugins.sh --require @webship.co/workspace-azure
 bash core/scripts/plugins.sh --activate azure
 bash core/scripts/plugins.sh --install azure
 bash core/scripts/plugins.sh --configure azure      # core/config/plugin.azure.settings.yml
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require azure --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page.
 
